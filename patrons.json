@@ -1,13 +1,6 @@
 {
   "goldTier": [
     {
-      "id": "111731287",
-      "type": "user",
-      "attributes": {
-        "full_name": "Diante Clark"
-      }
-    },
-    {
       "id": "7443910",
       "type": "user",
       "attributes": {
@@ -19,13 +12,6 @@
       "type": "user",
       "attributes": {
         "full_name": "Kevin"
-      }
-    },
-    {
-      "id": "6588868",
-      "type": "user",
-      "attributes": {
-        "full_name": "Salvatore Tosti"
       }
     }
   ],
@@ -120,13 +106,6 @@
       "attributes": {
         "full_name": "MsRiaCayde"
       }
-    },
-    {
-      "id": "218959896",
-      "type": "user",
-      "attributes": {
-        "full_name": "Pulsar Pocket"
-      }
     }
   ],
   "pastPatrons": [
@@ -135,6 +114,13 @@
       "type": "user",
       "attributes": {
         "full_name": "BMo"
+      }
+    },
+    {
+      "id": "111731287",
+      "type": "user",
+      "attributes": {
+        "full_name": "Diante Clark"
       }
     },
     {
@@ -250,11 +236,25 @@
       "type": "user"
     },
     {
+      "id": "218959896",
+      "type": "user",
+      "attributes": {
+        "full_name": "Pulsar Pocket"
+      }
+    },
+    {
       "attributes": {
         "full_name": "Rdust"
       },
       "id": "104804333",
       "type": "user"
+    },
+    {
+      "id": "6588868",
+      "type": "user",
+      "attributes": {
+        "full_name": "Salvatore Tosti"
+      }
     },
     {
       "id": "57539298",
